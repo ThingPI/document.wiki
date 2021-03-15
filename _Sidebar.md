@@ -1,6 +1,6 @@
 ## 🏠  Home
 
-[Home]()
+[Home](https://github.com/ThingPI/document/wiki)
 
 ## 💡  Ground Rule
 
