@@ -21,7 +21,7 @@
 
 ## 📚  기술 관련 공유
 
-[openCV]()
+[openCV]()  
 [스터디]()
 
 ## ⭐️  trouble shooting
