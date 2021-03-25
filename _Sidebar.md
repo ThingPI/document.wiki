@@ -17,7 +17,8 @@
 
 ## 📔  데일리 스크럼 기록
 
-[2021-03-15](https://github.com/ThingPI/document/wiki/2021_03_15)
+[2021-03-15](https://github.com/ThingPI/document/wiki/2021_03_15)  
+[2021-03-25](https://github.com/ThingPI/document/wiki/2021_03_25)  
 
 ## 📚  기술 관련 공유
 
