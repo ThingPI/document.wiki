@@ -20,6 +20,7 @@
 [2021-03-15](https://github.com/ThingPI/document/wiki/2021_03_15)  
 [2021-03-25](https://github.com/ThingPI/document/wiki/2021_03_25)  
 [2021-03-29](https://github.com/ThingPI/document/wiki/2021_03_29)  
+[2021-03-31](https://github.com/ThingPI/document/wiki/2021_03_31)  
 ## 📚  기술 관련 공유
 
 [openCV]()  
